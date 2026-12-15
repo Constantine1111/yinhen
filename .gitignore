@@ -13,3 +13,6 @@
 /.cache
 /verify_preset
 /发布
+
+# 签名配置含密钥库密码，仅本地保留；仓库内只提交脱敏模板
+/build-profile.json5
